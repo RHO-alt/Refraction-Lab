@@ -1,0 +1,6 @@
+{
+  "name": "Virtual Refraction Lab",
+  "description": "An interactive GCSE Physics simulation for the core practical on refraction, featuring a ray box, glass block, and measurement tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
